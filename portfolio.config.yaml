@@ -19,7 +19,7 @@ showPoweredBy: false  # Set to true to show a small "Made with GitVitae" badge i
 # ── Identity ───────────────────────────────────────────── (required) ──
 name: "Kowei Happy"              # Your name — shown in the header and used as a fallback in the avatar
 title: "UI/UX Design Student"
-tagLine: "Number one portfolio"
+tagline: "Number one portfolio"
 email: "kowei.happy2024@mlugalilee.edu.ng"
 phone: "+2349070801138"                    # Optional — e.g. "+1 (555) 000-1234". Shown in contact section and resume.
 location: "Texas, US"
